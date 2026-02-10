@@ -1,0 +1,241 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    padding-top: 20px;    
+    background-color: #f4f4f4;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 60px;
+    background-color: #ffffff;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    z-index: 1000; /* Ensures it stays on top of images */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+header nav a {
+    color: black;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+header nav a:hover {
+    color: #3a5e94;
+}
+
+@font-face {
+    font-family: 'logo';
+    src: url('../fonts/ganganee.ttf');
+}
+
+@font-face {
+    font-family: 'caption';
+    src: url('../fonts/malithi.ttf');
+}
+
+.branding {
+    display: flex;           /* Puts items in a row (side-by-side) */
+    align-items: center;     /* Centers them vertically */
+    gap: 15px;               /* Adds space between the image and the text */
+}
+
+.branding .img img {
+    height: 40px;            /* Set a fixed height for your logo */
+    width: auto;             /* Let width adjust automatically */
+    display: block;          /* Removes extra space below image */
+}
+
+.text-content {
+    display: flex;
+    flex-direction: column;  /* Stacks the Title and Caption vertically */
+    align-items: center;     /* Centers them horizontally */
+}
+
+.branding .logo {
+    font-family: 'logo';
+    color: #3a5e94;          /* Ensure this contrasts with your background */
+    font-size: 2rem;       /* Adjust size as needed */
+    line-height: 0.9;          /* Tighter line spacing */
+}
+
+.branding .caption {
+    font-family: 'caption';
+    color: #3a5e94;          /* Slightly lighter color for subtitle */
+    font-size: 0.55rem;        /* Small gap between title and caption */
+}
+
+.footer {
+    background-color: #3a5e94; /* Your theme blue */
+    color: #ffffff;
+    padding-top: 20px;
+    width: 100%;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap; /* Allows stacking on mobile */
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto; /* Centers the inner content */
+}
+
+
+.footer-branding {
+    display: flex;          /* This puts them in a row */
+    align-items: center;    /* Centers them vertically */
+    gap: 15px;              /* Space between circle and text */
+}
+
+.footer-bg-logo-container {
+    width: 125px;           /* Slightly smaller to fit side-by-side */
+    height: 125px;
+    background-color: rgba(255, 255, 255); /* Transparent white */
+    border-radius: 50%;
+    border: 2px solid rgba(255, 255, 255);
+    
+    display: flex;
+    justify-content: center;
+    
+    flex-shrink: 0;
+}
+
+.footer-bg-logo {
+    height: 120px; /* Adjust to fit inside the 100px circle */
+    width: auto;
+    display: block;
+    margin-right: 7px; /* Visual centering adjustment */
+    margin-top: 2px; /* Visual centering adjustment */
+    
+    /* Your existing white stroke filter */
+    filter: drop-shadow(1px 1px 0px #ffffff);
+}
+
+/* 4. Align the Text to the Left */
+.footer-text-content {
+    text-align: center; /* Ensures text aligns left, not center */
+    padding-left: 20px;
+}
+
+.footer-logo {
+    font-family: 'logo', sans-serif;
+    font-size: 5.5rem; /* Slightly smaller than 3.5rem to fit nicely */
+    line-height: 0.9;
+    margin-bottom: 5px;
+}
+
+.footer-desc {
+    font-family: 'caption';
+    font-size: 1.5rem;
+    margin-top: 0;
+    line-height: 0.6;
+}
+
+/* Column 2 & 3: Headings */
+.footer-col h3 {
+    font-size: 2rem;
+    margin-bottom: 2px;
+    border-bottom: 2px solid rgba(255,255,255,0.3);
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* Links List */
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 8px;
+}
+
+.footer-col a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-col a:hover {
+    color: #ffd700; /* Gold color on hover for high contrast */
+}
+
+/* Column 3: Contact Text */
+.footer-col p {
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* Bottom Copyright Bar */
+.footer-bottom {
+    background-color: #2b4670; /* A slightly darker shade of your blue */
+    text-align: center;
+    padding: 15px;
+    font-size: 0.8rem;
+    margin-top: 20px;
+}
+
+/* === 4. SECTION ("PAGE") STYLES === */
+section {
+    min-height: 100vh; /* Makes each section fill the screen */
+    background-color: white;
+}
+
+/* Alternate background colors for visual separation */
+section:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+html {
+    scroll-behavior: smooth; /* Enables smooth scrolling between sections */
+}
+
+.hero-banner {
+    /* 1. DEFINE THE LAYERS */
+    /* Layer 1 (Top): The Gradient (Black with 0.6 opacity to Transparent) */
+    /* Layer 2 (Bottom): The Image */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.5)), 
+                      url('../images/back_corn.jpg');
+    
+    /* 2. POSITIONING */
+    height: 500px;           /* Adjust height as needed */
+    background-size: cover;  /* Ensures image covers the whole area */
+    background-position: center;
+    
+    /* 3. CENTER THE TEXT */
+    display: flex;
+    justify-content: center; /* Horizontal Center */
+    align-items: center;     /* Vertical Center */
+    text-align: center;
+    position: relative;
+}
+
+/* Footer Columns */
+.hero-text {
+    align-items: center;
+}
+
+.hero-desc {
+    font-family: caption;
+    color: white;
+    font-size: 2rem;
+}
+
+.hero-logo {
+    font-family: 'logo';
+    color: white;
+    font-size: 7rem;
+    line-height: 0.4;
+}
