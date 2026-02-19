@@ -16,7 +16,6 @@ body {
     margin: 0;
     padding: 0;
     font-family: 'eng';
-    padding-top: 20px;    
 }
 
 header {
@@ -258,7 +257,6 @@ html {
 
 .sub-banner {
     position: relative;
-    height: 700px;
     width:100%;
     overflow:hidden;
     display: flex;
@@ -509,11 +507,11 @@ html {
     /* Scale down giant fonts in the Hero section */
     .hero-logo {
         font-size: 4rem; /* Scaled down from 7rem */
-        line-height: 1;
+        line-height: 0.4;
     }
 
     .hero-desc {
-        font-size: 1.5rem; /* Scaled down from 2rem */
+        font-size: 1.1rem; /* Scaled down from 2rem */
     }
 
     /* Fix the Sub-banner and massive margins */
@@ -549,17 +547,11 @@ html {
 
     .footer-logo {
         font-size: 3.5rem; /* Scaled down from 5.5rem */
+        line-height: 0.9;
     }
 
-    .footer-col {
-        margin-bottom: 30px;
-        width: 100%;
-    }
-
-    /* Fix bullet point alignment when text is centered */
-    .footer-col ul {
-        display: inline-block;
-        text-align: left;
+    .footer-desc {
+        font-size: 0.95rem;
     }
 
     /* Button adjustments for small screens */
@@ -581,9 +573,25 @@ html {
    ======================================================= */
 @media screen and (max-width: 480px) {
     .hero-logo {
-        font-size: 3rem; 
+        font-size: 3rem;
+        line-height: 0.4;
+    }
+    .hero-desc {
+        font-size: 0.8rem;
     }
     .branding .logo {
         font-size: 1.5rem;
+    }
+    .branding .caption {
+        font-size: 0.4rem;
+    }
+    .footer-text-content {
+        font-size: 1.5rem;
+    }
+    .footer-desc {
+        font-size: 1rem;
+    }
+    .page-title {
+        font-size:25px
     }
 }
